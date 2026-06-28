@@ -1,0 +1,70 @@
+# Arabic Translation — Smart AI Assistant v2
+# Copyright (C) 2024
+msgid ""
+msgstr ""
+"Project-Id-Version: Smart AI Assistant 2.0.0\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0?0:n==1?1:n==2?2:n%100>=3&&n%100<=10?3:n%100>=11&&n%100<=99?4:5;\n"
+
+msgid "Smart Assistant"
+msgstr "المساعد الذكي"
+
+msgid "لوحة التحكم"
+msgstr "لوحة التحكم"
+
+msgid "الإعدادات العامة"
+msgstr "الإعدادات العامة"
+
+msgid "الهوية البصرية"
+msgstr "الهوية البصرية"
+
+msgid "إعدادات OpenAI"
+msgstr "إعدادات OpenAI"
+
+msgid "الإجابات المباشرة"
+msgstr "الإجابات المباشرة"
+
+msgid "قاعدة المعرفة"
+msgstr "قاعدة المعرفة"
+
+msgid "فهرس RAG"
+msgstr "فهرس RAG"
+
+msgid "المحادثات"
+msgstr "المحادثات"
+
+msgid "الإحصائيات"
+msgstr "الإحصائيات"
+
+msgid "السجلات"
+msgstr "السجلات"
+
+msgid "الأمان"
+msgstr "الأمان"
+
+msgid "استيراد / تصدير"
+msgstr "استيراد / تصدير"
+
+msgid "الأسئلة الشائعة"
+msgstr "الأسئلة الشائعة"
+
+msgid "سؤال شائع"
+msgstr "سؤال شائع"
+
+msgid "متاح الآن"
+msgstr "متاح الآن"
+
+msgid "اكتب سؤالك…"
+msgstr "اكتب سؤالك…"
+
+msgid "إرسال"
+msgstr "إرسال"
+
+msgid "مرحباً! أنا %s. كيف يمكنني مساعدتك؟"
+msgstr "مرحباً! أنا %s. كيف يمكنني مساعدتك؟"
+
+msgid "الإجابات المباشرة تُعاد فوراً دون استدعاء OpenAI — توفير في التكلفة وزيادة في السرعة."
+msgstr "الإجابات المباشرة تُعاد فوراً دون استدعاء OpenAI — توفير في التكلفة وزيادة في السرعة."

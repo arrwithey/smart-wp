@@ -1,0 +1,76 @@
+/* Smart AI Assistant v2 — Admin CSS (Arabic/RTL Support) */
+:root{--saa-primary:#2563eb;--saa-success:#16a34a;--saa-warn:#d97706;--saa-err:#dc2626;--saa-bg:#f8fafc;--saa-card:#fff;--saa-border:#e2e8f0;--saa-text:#1e293b;--saa-muted:#64748b;--r:10px}
+.saa-wrap{margin:20px 20px 20px 0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif}
+.saa-wrap[dir="rtl"]{margin:20px 0 20px 20px}
+.saa-page-title{font-size:22px;font-weight:700;color:var(--saa-text);margin-bottom:20px;display:flex;align-items:center;gap:8px}
+/* Cards */
+.saa-card{background:var(--saa-card);border:1px solid var(--saa-border);border-radius:var(--r);margin-bottom:20px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.saa-card-head{padding:14px 18px;border-bottom:1px solid var(--saa-border);background:#fafbfc}.saa-card-head h2{margin:0;font-size:15px;font-weight:600}
+.saa-card-body{padding:18px}
+.saa-card-footer{padding:12px 18px;border-top:1px solid var(--saa-border);background:#fafbfc;display:flex;gap:8px;align-items:center}
+/* Grid */
+.saa-grid-2col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:900px){.saa-grid-2col{grid-template-columns:1fr}}
+/* Stat cards */
+.saa-stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px}
+@media(max-width:1100px){.saa-stats-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.saa-stats-grid{grid-template-columns:1fr}}
+.saa-stat-card{background:var(--saa-card);border:1px solid var(--saa-border);border-radius:var(--r);padding:18px;display:flex;align-items:center;gap:14px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.saa-stat-icon{font-size:26px;width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.saa-stat-value{font-size:26px;font-weight:700;color:var(--saa-text);line-height:1}
+.saa-stat-label{font-size:12px;color:var(--saa-muted);margin-top:3px;text-transform:uppercase;letter-spacing:.4px}
+.saa-blue .saa-stat-icon{background:#dbeafe;color:#2563eb}
+.saa-green .saa-stat-icon{background:#dcfce7;color:#16a34a}
+.saa-purple .saa-stat-icon{background:#ede9fe;color:#7c3aed}
+.saa-orange .saa-stat-icon{background:#ffedd5;color:#ea580c}
+/* Forms */
+.saa-field-row{margin-bottom:18px}
+.saa-field-row label{display:block;font-size:13px;font-weight:600;color:var(--saa-text);margin-bottom:5px}
+.saa-input{width:100%;max-width:480px;padding:8px 11px;border:1px solid var(--saa-border);border-radius:7px;font-size:14px;color:var(--saa-text);background:#fff;box-sizing:border-box;transition:border-color .15s}
+.saa-input:focus{outline:none;border-color:var(--saa-primary);box-shadow:0 0 0 3px rgba(37,99,235,.1)}
+.saa-textarea{min-height:90px;resize:vertical}
+.saa-desc{font-size:12px;color:var(--saa-muted);margin-top:4px}
+.required{color:var(--saa-err)}
+/* Toggle */
+.saa-toggle{position:relative;display:inline-block;width:42px;height:24px}
+.saa-toggle input{opacity:0;width:0;height:0}
+.saa-toggle-slider{position:absolute;cursor:pointer;inset:0;background:#cbd5e1;border-radius:24px;transition:.2s}
+.saa-toggle-slider::before{content:"";position:absolute;width:18px;height:18px;left:3px;bottom:3px;background:#fff;border-radius:50%;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.saa-toggle input:checked+.saa-toggle-slider{background:var(--saa-primary)}
+.saa-toggle input:checked+.saa-toggle-slider::before{transform:translateX(18px)}
+/* Buttons */
+.saa-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:7px;font-size:13px;font-weight:600;cursor:pointer;border:none;text-decoration:none;transition:all .15s}
+.saa-btn-primary{background:var(--saa-primary);color:#fff}.saa-btn-primary:hover{background:#1d4ed8;color:#fff}
+.saa-btn-outline{background:transparent;color:var(--saa-primary);border:1.5px solid var(--saa-primary)}.saa-btn-outline:hover{background:var(--saa-primary);color:#fff}
+.saa-btn-ghost{background:transparent;color:var(--saa-muted);border:1px solid var(--saa-border)}.saa-btn-ghost:hover{border-color:#94a3b8;color:var(--saa-text)}
+.saa-btn:disabled{opacity:.5;cursor:not-allowed}
+/* Badges */
+.saa-badge{display:inline-flex;align-items:center;padding:2px 9px;border-radius:20px;font-size:11px;font-weight:600;background:#f1f5f9;color:#475569}
+.saa-badge-ok{background:#dcfce7;color:#15803d}
+.saa-badge-err{background:#fee2e2;color:#b91c1c}
+.saa-badge-warn{background:#fef9c3;color:#92400e}
+.saa-badge-muted{background:#f1f5f9;color:#64748b}
+/* Table */
+.saa-table{width:100%;border-collapse:collapse;font-size:13px}
+.saa-table th{text-align:right;padding:9px 14px;background:var(--saa-bg);border-bottom:2px solid var(--saa-border);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:var(--saa-muted)}
+.saa-table td{padding:11px 14px;border-bottom:1px solid var(--saa-border);vertical-align:middle}
+.saa-table tr:last-child td{border-bottom:none}
+.saa-table tr:hover td{background:#f8fafc}
+/* Alerts */
+.saa-alert{padding:12px 16px;border-radius:8px;border-right:4px solid;font-size:13px;margin-bottom:16px}
+.saa-alert-ok{background:#f0fdf4;border-color:#22c55e;color:#15803d}
+.saa-alert-info{background:#f0f9ff;border-color:#38bdf8;color:#0369a1}
+/* Info table */
+.saa-info-table{width:100%;font-size:13px;border-collapse:collapse}
+.saa-info-table td{padding:6px 0;border-bottom:1px solid #f1f5f9}
+.saa-info-table td:first-child{color:var(--saa-muted);width:50%}
+/* Image upload */
+.saa-image-upload{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.saa-img-preview{width:72px;height:72px;border:2px dashed var(--saa-border);border-radius:8px;overflow:hidden;background:var(--saa-bg);display:flex;align-items:center;justify-content:center}
+.saa-img-preview img{width:100%;height:100%;object-fit:cover}
+/* Toast */
+#saa-toast{position:fixed;bottom:20px;left:20px;z-index:99999;display:flex;flex-direction:column;gap:6px}
+[dir="rtl"] #saa-toast{left:auto;right:20px}
+.saa-toast{background:#1e293b;color:#fff;padding:11px 16px;border-radius:8px;font-size:13px;box-shadow:0 4px 16px rgba(0,0,0,.2);animation:saaToast .25s ease;max-width:340px}
+.saa-toast.ok{background:#15803d}.saa-toast.err{background:#b91c1c}
+@keyframes saaToast{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
